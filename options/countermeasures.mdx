@@ -40,7 +40,7 @@ function oGq6X3v() {
 
 ### Crash Process
 
-The default behavior is to crash the process This is done by an infinite loop to ensure the process becomes useless.
+The default behavior is to crash the process. This is done by an infinite loop to ensure the process becomes useless.
 
 ```js lines
 while(true) {
@@ -63,7 +63,7 @@ If the function is defined within the locked code, it must follow the local name
 
 1. The function must be defined at the top-level of your program.
 2. The function must not rely on any scoped variables.
-3. The function cannot call functions outside it's context.
+3. The function cannot call functions outside its context.
 
 These rules are necessary to prevent an infinite loop from occurring.
 
